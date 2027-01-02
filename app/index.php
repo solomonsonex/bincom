@@ -21,9 +21,17 @@
             min-height: 300px;
 
 
+
             &:hover {
                 transform: scale(1.05);
             }
+        }
+        .card-body{
+             align-items: center!important;
+            justify-content: center!important;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
         }
     </style>
 </head>
@@ -36,21 +44,12 @@
         </div>
 
         <section class='container my-5 shadow row mx-auto py-4'>
+            
             <div class="col-6 col-md-4">
                 <div class="card shadow">
                     <div class="card-body">
                         <h3>Question 1: Individual Polling Unit Result</h3>
-                        <p>Select an LGA, Ward, and Polling Unit using chained dropdowns to view party-by-party results.</p>
-                        <a href="polling_unit.php" class="btn btn-primary">View Polling Unit Results</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-6 col-md-4">
-                <div class="card shadow">
-                    <div class="card-body">
-                        <h3>Question 1: Individual Polling Unit Result</h3>
-                        <p>Select an LGA, Ward, and Polling Unit using chained dropdowns to view party-by-party results.</p>
-                        <a href="polling_unit.php" class="btn btn-primary">View Polling Unit Results</a>
+                        <a href="q1.php" class="btn btn-primary">View Polling Unit Results</a>
                     </div>
                 </div>
             </div>
@@ -58,8 +57,7 @@
                 <div class="card shadow">
                     <div class="card-body">
                         <h3>Question 2: Summed LGA Total Results</h3>
-                        <p>Calculate the total votes per party across all polling units in a selected Local Government Area.</p>
-                        <a href="lga_results.php" class="btn btn-primary">View LGA Totals</a>
+                        <a href="q2.php" class="btn btn-primary">View LGA Totals</a>
                     </div>
                 </div>
             </div>
@@ -69,17 +67,7 @@
                     <div class="card-body">
 
                         <h3>Question 2: Summed LGA Total Results</h3>
-                        <p>Calculate the total votes per party across all polling units in a selected Local Government Area.</p>
                         <a href="lga_results.php" class="btn btn-primary">View LGA Totals</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-6 col-md-4">
-                <div class="card shadow">
-                    <div class="card-body">
-                        <h3>Question 3: Store New Polling Unit Results</h3>
-                        <p>Enter and save election scores for all parties for a new polling unit.</p>
-                        <a href="add_result.php" class="btn btn-primary">Add New Results</a>
                     </div>
                 </div>
             </div>

@@ -2,3 +2,12 @@
     Order allow,deny
     Deny from all
 </Files>
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Stop if the request is already inside the /app folder
+    RewriteCond %{REQUEST_URI} !^/app/
+
+    # Redirect all requests internally to the /app directory
+    RewriteRule ^(.*)$ /app/$1 [L]
+</IfModule>

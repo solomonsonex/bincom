@@ -165,7 +165,7 @@ class Elections
 
             return [
                 'status' => true,
-                'message' => 'Results saved successfully'. json_encode($records)
+                'message' => 'Results saved successfully'
             ];
         } catch (PDOException $e) {
             if ($this->conn->inTransaction()) {
