@@ -1,2 +1,1 @@
-git rm --cached .env sql.sql
-git commit -m "Stop tracking .env and sql.sql"
+
