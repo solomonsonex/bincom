@@ -1,0 +1,12 @@
+  .table-container {
+            height: 80vh;
+            overflow-y: auto;
+            width: 800px;
+        }
+
+        #table_section {
+            transition: all 0.5s ease-in-out;
+            transform: scale(0);
+        }
+        header h1{font-size: 1.6rem;}
+        header{padding: 10px 30px;}
